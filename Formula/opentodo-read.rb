@@ -2,43 +2,43 @@
 class OpentodoRead < Formula
   desc "Self-hosted reader: everything you follow, down to five articles a day"
   homepage "https://read.open-todo.app"
-  version "0.2.0"
+  version "0.3.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/opentodoread-darwin-arm64"
-      sha256 "02c06972a3f76137e90b8a3d76b5edcb631395f4e43d9e783b9e35f2d3610be5"
+      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/opentodoread-darwin-arm64"
+      sha256 "083134edcff89cac95c21f9ec22375f4ad5b9f7ca77efe90d37e38d25f8e0943"
       resource "otr" do
-        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/otr-darwin-arm64"
-        sha256 "7bfed8505412267fa0b3a97fdb561009757ad60abbcff74e3e762e65796f86e7"
+        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/otr-darwin-arm64"
+        sha256 "4a8ee2ab64529c37a867afc971a9f12a56a8e4c6936933265447147147c4d754"
       end
     end
     on_intel do
-      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/opentodoread-darwin-amd64"
-      sha256 "61f9f5bba3f7f7622b8f6f01a0c6f54cd8fa6eae47880a6bf15c1c66e078a120"
+      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/opentodoread-darwin-amd64"
+      sha256 "195cb2d754eba482ecaeae9a6f1e042bbe42bb5fe30c0cf3e0088b38eed8bcda"
       resource "otr" do
-        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/otr-darwin-amd64"
-        sha256 "2c4ecdedfa6f40165777669493fb35434d2aff0bc3e94c815315c4429f945fc7"
+        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/otr-darwin-amd64"
+        sha256 "15a614974c0a6477b139cbb24732bda946ebca9540c4af3c99b474a79af64545"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/opentodoread-linux-arm64"
-      sha256 "f92d037f9417201baf317a113a0df25acdc0ce34d8e88377c7d834dff6b1edc0"
+      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/opentodoread-linux-arm64"
+      sha256 "45a3bdc9e8ef2c9aec87c90b857a6d53793daa474eb0317442830e6b223d753e"
       resource "otr" do
-        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/otr-linux-arm64"
-        sha256 "8a222c9015ee60bdef8ec5e3c3b27316356a4a84176d6d61f4efffe37a69f1b3"
+        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/otr-linux-arm64"
+        sha256 "6e9ea282a3be69a761896691546b20ffc3b7fbd794ca0583e14010d08e15097c"
       end
     end
     on_intel do
-      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/opentodoread-linux-amd64"
-      sha256 "e6472362542dd5a06ef2ae795d683c07eaa6e480ef0a16ffa78be748185cd634"
+      url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/opentodoread-linux-amd64"
+      sha256 "49a00afd3680ee11de802ad9b5442ddab46466e9d5701b3da632ec445f981122"
       resource "otr" do
-        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/otr-linux-amd64"
-        sha256 "b5832badf087316e5c795283aade48381e7ed182189ea703874e669d0b309646"
+        url "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/otr-linux-amd64"
+        sha256 "365d3e0394a6d37486877144430d6eda0b9aad697376eed80b88f530df54d52a"
       end
     end
   end
