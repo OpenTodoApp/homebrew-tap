@@ -2,28 +2,28 @@
 class OpentodoCli < Formula
   desc "Command-line client for OpenTodo, the self-hosted task manager"
   homepage "https://open-todo.app"
-  version "1.26.0"
+  version "1.27.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.26.0/ot-darwin-arm64"
-      sha256 "2e1da30d2a591a47f5686d01c04dab90d9769f65dd0cb221beb163c471494686"
+      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.27.0/ot-darwin-arm64"
+      sha256 "8e698b7b83113b74482f217b5021e9df94bc2aaf30c0291e8188dbdffffcc690"
     end
     on_intel do
-      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.26.0/ot-darwin-amd64"
-      sha256 "02a2da6d19cdc3f167182fb989c62bb04a522c4d05296a853bab61a28b5754ce"
+      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.27.0/ot-darwin-amd64"
+      sha256 "c24d9e777b3f94da14db6597d08fb68d7ac2dfb4e29c0e572fac701958281c10"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.26.0/ot-linux-arm64"
-      sha256 "310ecd0e971e4e8cd666f0de4c1db178ead15ce0544c83b6e9438d5a016b8ea5"
+      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.27.0/ot-linux-arm64"
+      sha256 "119f3c3f1de13c2e98d6fae5d91aaf58aeb462a709d9fd86537d70cefac93c1c"
     end
     on_intel do
-      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.26.0/ot-linux-amd64"
-      sha256 "4992358b1bb3c67e2688c6b31aafeee2698023119ee67b69fbd1d15dab53fe5d"
+      url "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.27.0/ot-linux-amd64"
+      sha256 "166cc5374347dc99dc950795b30717fbe4ff2285d4d93b0072580bb35a2ab18b"
     end
   end
 
